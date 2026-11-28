@@ -2,7 +2,7 @@ module gokrazy/build/github.com/ascension-association/ramekin
 
 go 1.27.3
 
-require github.com/ascension-association/ramekin v0.3.14
+require github.com/ascension-association/ramekin v0.3.15
 
 require (
 	filippo.io/age v1.3.2 // indirect
