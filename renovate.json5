@@ -1,7 +1,7 @@
 // Update policy: github.com/ascension-association/FLTR (default.json).
-// Tracks the firmware's packages in the gokrazy builddir: gokrazy (via the
-// ben-auo/gokrazy replace, plus upstream's pseudo-version as a hint that
-// upstream moved), kernel.r76s, ramekind and gk-lockscreen.
+// Tracks the firmware's packages in the gokrazy builddir: kernel.r76s,
+// ramekind, gk-lockscreen, and upstream gokrazy's pseudo-version as a hint
+// that upstream moved.
 {
   $schema: 'https://docs.renovatebot.com/renovate-schema.json',
   extends: ['github>ascension-association/FLTR'],
@@ -9,6 +9,14 @@
     {
       // gok writes these go directives; the appliance's go.mod tracks Go.
       matchDatasources: ['golang-version'],
+      enabled: false,
+    },
+    {
+      // The ben-auo/gokrazy replace pins the fix-testboot-cmdline branch
+      // (gokrazy issue #395). Renovate can only follow the fork's default
+      // branch, which lacks the fix: a firmware built from it can't install
+      // any later firmware. Move this pin by hand.
+      matchPackageNames: ['github.com/ben-auo/gokrazy'],
       enabled: false,
     },
   ],
