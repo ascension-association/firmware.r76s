@@ -1,0 +1,15 @@
+// Update policy: github.com/ascension-association/FLTR (default.json).
+// Tracks the firmware's packages in the gokrazy builddir: gokrazy (via the
+// ben-auo/gokrazy replace, plus upstream's pseudo-version as a hint that
+// upstream moved), kernel.r76s, ramekind and gk-lockscreen.
+{
+  $schema: 'https://docs.renovatebot.com/renovate-schema.json',
+  extends: ['github>ascension-association/FLTR'],
+  packageRules: [
+    {
+      // gok writes these go directives; the appliance's go.mod tracks Go.
+      matchDatasources: ['golang-version'],
+      enabled: false,
+    },
+  ],
+}
