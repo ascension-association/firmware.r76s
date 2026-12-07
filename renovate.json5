@@ -5,6 +5,10 @@
 {
   $schema: 'https://docs.renovatebot.com/renovate-schema.json',
   extends: ['github>ascension-association/FLTR'],
+  // No go mod tidy here: the builddir modules only pin packages and have no
+  // Go code, so tidy deletes every require in them (it emptied ramekind's
+  // and gk-lockscreen's pins in December 2026).
+  postUpdateOptions: [],
   packageRules: [
     {
       // gok writes these go directives; the appliance's go.mod tracks Go.
