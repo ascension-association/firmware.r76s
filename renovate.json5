@@ -1,7 +1,7 @@
 // Update policy: github.com/ascension-association/FLTR (default.json).
 // Tracks the firmware's packages in the gokrazy builddir: kernel.r76s,
-// ramekind, gk-lockscreen, and upstream gokrazy's pseudo-version as a hint
-// that upstream moved.
+// ramekind, and upstream gokrazy's pseudo-version as a hint that upstream
+// moved. gk-lockscreen's pins are moved by hand.
 {
   $schema: "https://docs.renovatebot.com/renovate-schema.json",
   extends: ["github>ascension-association/FLTR"],
@@ -21,6 +21,13 @@
       // branch, which lacks the fix: a firmware built from it can't install
       // any later firmware. Move this pin by hand.
       matchPackageNames: ["github.com/ben-auo/gokrazy"],
+      enabled: false,
+    },
+    {
+      // Even with tidy off, Renovate's updates to gk-lockscreen's pins
+      // deleted every require in them (firmware.r76s#7 and #8, December
+      // 2026). Move these pins by hand with go get, then check the diff.
+      matchFileNames: ['gokrazy/firmware.r76s/builddir/github.com/ascension-association/gk-lockscreen/go.mod'],
       enabled: false,
     },
   ],
