@@ -7,7 +7,7 @@ require (
 	filippo.io/edwards25519 v1.2.0 // indirect
 	filippo.io/hpke v0.4.0 // indirect
 	github.com/ProtonMail/go-crypto v1.4.1 // indirect
-	github.com/ascension-association/ramekin v0.4.3 // indirect
+	github.com/ascension-association/ramekin v0.4.4 // indirect
 	github.com/cloudflare/circl v1.6.3 // indirect
 	github.com/gokrazy/updater v0.0.0-20261116075426-e284d6734437 // indirect
 	github.com/google/go-containerregistry v0.22.1 // indirect

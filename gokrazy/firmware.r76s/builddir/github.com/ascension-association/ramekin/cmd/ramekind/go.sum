@@ -10,6 +10,8 @@ github.com/ascension-association/ramekin v0.4.1 h1:qMH071KHa1tZ293zxEDOBDMosaWkd
 github.com/ascension-association/ramekin v0.4.1/go.mod h1:xgNy8+cQwb4wRjAien0HsRUjVYs9PDrJ5Qi/uH2dqoU=
 github.com/ascension-association/ramekin v0.4.3 h1:HdJMlT/6pcixkHwlBM/kmoYr8a/zA6YYTeep4yLth9g=
 github.com/ascension-association/ramekin v0.4.3/go.mod h1:FQnlDllXF/lLS89tPDCQyRzNWXd6yNIOkSBdvY0d/g8=
+github.com/ascension-association/ramekin v0.4.4 h1:R0S8CvUAQ+DDF/NY6sXhPs4B/yQPfAQj2IBmeI1S7Yc=
+github.com/ascension-association/ramekin v0.4.4/go.mod h1:FQnlDllXF/lLS89tPDCQyRzNWXd6yNIOkSBdvY0d/g8=
 github.com/cloudflare/circl v1.6.3 h1:9GPOhQGF9MCYUeXyMYlqTR6a5gTrgR/fBLXvUgtVcg8=
 github.com/cloudflare/circl v1.6.3/go.mod h1:2eXP6Qfat4O/Yhh8BznvKnJ+uzEoTQ6jVKJRn81BiS4=
 github.com/gokrazy/updater v0.0.0-20261116075426-e284d6734437 h1:Kqe1fxTaGoxpZ0Xe8ux7Tr0lGTo2aVbTWGbbLuToORg=
