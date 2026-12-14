@@ -29,8 +29,8 @@
       // 2026), and ramekind's pins are built the same way. Move these pins
       // by hand with go get, then check the diff.
       matchFileNames: [
-        'gokrazy/firmware.r76s/builddir/github.com/ascension-association/gk-lockscreen/go.mod',
-        'gokrazy/firmware.r76s/builddir/github.com/ascension-association/ramekin/cmd/ramekind/go.mod',
+        "gokrazy/firmware.r76s/builddir/github.com/ascension-association/gk-lockscreen/go.mod",
+        "gokrazy/firmware.r76s/builddir/github.com/ascension-association/ramekin/cmd/ramekind/go.mod",
       ],
       enabled: false,
     },
