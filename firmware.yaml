@@ -6,6 +6,6 @@ releases:
   github: ascension-association/firmware.r76s
   branch: main
 signing:
-  key: keys/firmware-sign.key       # secret: never commit it
-  pubkey: keys/firmware-sign.pub   # devices and projects trust this key
+  key: keys/firmware-sign.key # secret: never commit it
+  pubkey: keys/firmware-sign.pub # devices and projects trust this key
 channels: [stable]
