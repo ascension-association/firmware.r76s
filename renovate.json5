@@ -3,8 +3,8 @@
 // ramekind, gk-lockscreen, and upstream gokrazy's pseudo-version as a hint
 // that upstream moved.
 {
-  $schema: 'https://docs.renovatebot.com/renovate-schema.json',
-  extends: ['github>ascension-association/FLTR'],
+  $schema: "https://docs.renovatebot.com/renovate-schema.json",
+  extends: ["github>ascension-association/FLTR"],
   // No go mod tidy here: the builddir modules only pin packages and have no
   // Go code, so tidy deletes every require in them (it emptied ramekind's
   // and gk-lockscreen's pins in December 2026).
@@ -12,7 +12,7 @@
   packageRules: [
     {
       // gok writes these go directives; the appliance's go.mod tracks Go.
-      matchDatasources: ['golang-version'],
+      matchDatasources: ["golang-version"],
       enabled: false,
     },
     {
@@ -20,7 +20,7 @@
       // (gokrazy issue #395). Renovate can only follow the fork's default
       // branch, which lacks the fix: a firmware built from it can't install
       // any later firmware. Move this pin by hand.
-      matchPackageNames: ['github.com/ben-auo/gokrazy'],
+      matchPackageNames: ["github.com/ben-auo/gokrazy"],
       enabled: false,
     },
   ],

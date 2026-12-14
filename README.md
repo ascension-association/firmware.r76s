@@ -17,6 +17,7 @@ Official [Ramekin](https://github.com/ascension-association/ramekin) firmware fo
      board: r76s
    ```
 4. Claim the device. It takes your project's signing key, settings and fleet key, so it can install your current app release right away:
+
    ```sh
    ramekin device claim kitchen-01 <its-ip> --health-http http://127.0.0.1/
    ```
