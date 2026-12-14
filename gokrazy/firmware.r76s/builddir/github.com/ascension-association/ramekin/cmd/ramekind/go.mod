@@ -1,13 +1,13 @@
 module gokrazy/build/github.com/ascension-association/ramekin
 
-go 1.27.4
+go 1.27.5
 
 require (
 	filippo.io/age v1.4.0 // indirect
 	filippo.io/edwards25519 v1.2.0 // indirect
 	filippo.io/hpke v0.4.0 // indirect
 	github.com/ProtonMail/go-crypto v1.4.1 // indirect
-	github.com/ascension-association/ramekin v0.4.1 // indirect
+	github.com/ascension-association/ramekin v0.4.3 // indirect
 	github.com/cloudflare/circl v1.6.3 // indirect
 	github.com/gokrazy/updater v0.0.0-20261116075426-e284d6734437 // indirect
 	github.com/google/go-containerregistry v0.22.1 // indirect
@@ -19,7 +19,7 @@ require (
 	github.com/sylabs/sif/v2 v2.24.2 // indirect
 	github.com/youmark/pkcs8 v0.0.0-20240726163527-a2c0da244d78 // indirect
 	golang.org/x/crypto v0.59.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/term v0.48.0 // indirect
 	google.golang.org/genproto/googleapis/api v0.0.0-20260727163830-6c54dddc4772 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
